@@ -2,13 +2,8 @@
 
 This page serves as a guide to understand the structure and design of the library as well as provides documentation for the APIs with simple test files. For easy navigation, the guide is structured as follows:
 
-- [Driver Design]()
-- API Documentation
-  - [GPIO]()
-  - [SPI]()
-  - [I2C]()
-  - [UART]()
--
+- [Developers](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/wiki/Developers)
+- [Recruiters](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/wiki/Recruiters)
 
 The apis were tested on STM32F413ZH Nucleo-144 containing ARM Cortex M4 and the communication protocols were tested with an Arduino Uno Rev3.
 
