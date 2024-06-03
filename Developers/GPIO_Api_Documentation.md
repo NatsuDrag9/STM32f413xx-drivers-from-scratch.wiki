@@ -2,7 +2,7 @@
 
 This is a documentation for GPIO handle structure, GPIO pin configuration structure and the various GPIO prototypes in [gpio_driver.h](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/blob/main/code/drivers/inc/usr_stm32f413xx_gpio_driver.h).
 
-### GPIO Handle Structure (GPIO_Handle_t)
+### GPIO Handle Structure (`GPIO_Handle_t`)
 
 The GPIO handle structure (`GPIO_Handle_t`) is used to manage GPIO pins. It contains the following fields:
 
@@ -20,7 +20,7 @@ The GPIO handle structure (`GPIO_Handle_t`) is used to manage GPIO pins. It cont
     GPIO_Handle.GPIO_PinConfig.GPIO_PinOPType = GPIO_OP_TYPE_PP;
     GPIO_Handle.GPIO_PinConfig.GPIO_PinAltFunMode = GPIO_MODE_ALTFN;
 
-### GPIO Pin Configuration Structure (GPIO_PinConfig_t)
+### GPIO Pin Configuration Structure (`GPIO_PinConfig_t`)
 
 The GPIO pin configuration structure (GPIO_PinConfig_t) is used to configure individual GPIO pins. It contains the following fields:
 
