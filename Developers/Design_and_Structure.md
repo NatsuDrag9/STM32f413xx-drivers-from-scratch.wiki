@@ -21,7 +21,7 @@ The header file of each peripheral driver contains:
 - API prototypes
 - And, macros for various modes that need to be configured
 
-<img src="/assets/driver_layer.webp" alt="driver-layer"></img>
+<img src="./assets/driver_layer.webp" alt="driver-layer"></img>
 
 ### Implementation of Driver Layer (APIs)
 
@@ -40,13 +40,13 @@ The drivers for the following ports (for GPIO) / peripherals (for serial protoco
 - USARTx (x = 1, 2, 3, 6)
 - UARTx (x = 4, 5, 7, 8, 9, 10)
 
-<img src="/assets/gpio_driver_layer.webp" alt="gpio-driver-layer"></img>
+<img src="./assets/gpio_driver_layer.webp" alt="gpio-driver-layer"></img>
 
-<img src="/assets/i2c_driver_layer.webp" alt="i2c-driver-layer"></img>
+<img src="./assets/i2c_driver_layer.webp" alt="i2c-driver-layer"></img>
 
-<img src="/assets/spi_driver_layer.webp" alt="spi-driver-layer"></img>
+<img src="./assets/spi_driver_layer.webp" alt="spi-driver-layer"></img>
 
-<img src="/assets/usart_driver_layer.webp" alt="usart-driver-layer"></img>
+<img src="./assets/usart_driver_layer.webp" alt="usart-driver-layer"></img>
 
 The second block contains a list of APIs defined in the header file. The third block indicates the implementation of the APIs to be used to interact with the corresponding peripheral in .c files.
 
