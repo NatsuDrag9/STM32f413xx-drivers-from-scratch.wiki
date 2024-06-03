@@ -27,8 +27,9 @@ The header file of each peripheral driver contains:
 
 The implementation is structured as follows:
 
-1. Driver layer - An abstraction layer containing one or more functions that call the APIs based on input parameters.\n
+1. Driver layer - An abstraction layer containing one or more functions that call the APIs based on input parameters.<br>
    **Note** - _Currently, this layer is not implemented yet and is under development_
+
 2. APIs - An abstraction layer over the code that directly interacts with the hardware
 3. Firmware - Code that directly interacts with the hardware by setting/clearing registers
 
