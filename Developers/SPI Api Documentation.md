@@ -85,7 +85,7 @@ This structure holds the configuration settings for the SPI peripheral.
 
 - **Description**: Initializes the SPI peripheral by setting its configuration.
 - **Parameters**:
-- **pSPIHandle**: Pointer to the SPI handle to set the SPI configuration.
+  - **pSPIHandle**: Pointer to the SPI handle to set the SPI configuration.
 - **Return**: None
 - **Note**: None
 
@@ -95,7 +95,7 @@ This structure holds the configuration settings for the SPI peripheral.
 
 - **Description**: De-initializes the specified SPI peripheral by resetting it to the default state.
 - **Parameters**:
-- **pSPIx**: Base address of the SPI peripheral to be de-initialized.
+  - **pSPIx**: Base address of the SPI peripheral to be de-initialized.
 - **Return**: None
 - **Note**: None
 
@@ -105,10 +105,10 @@ This structure holds the configuration settings for the SPI peripheral.
 
 - **Description**: Sends data via the specified SPI peripheral.
 - **Parameters**:
-- **pSPIx**: Handle to the SPI peripheral from which data is being sent.
-- **pTxBuffer**: Pointer to the transmitter buffer where the data being sent is stored.
-- **length**: Number of bytes to transmit.
-- **Return**: None
+  - **pSPIx**: Handle to the SPI peripheral from which data is being sent.
+  - **pTxBuffer**: Pointer to the transmitter buffer where the data being sent is stored.
+  - **length**: Number of bytes to transmit.
+  - **Return**: None
 - **Note**: This is a blocking call (polling).
 
 #### SPI Data Send in Interrupt Mode
@@ -117,10 +117,10 @@ This structure holds the configuration settings for the SPI peripheral.
 
 - **Description**: Sends data via the specified SPI peripheral in interrupt mode.
 - **Parameters**:
-- **pSPIHandle**: SPI handle of the SPI peripheral from which data is being sent.
-- **pTxBuffer**: Pointer to the transmitter buffer where the data being sent is stored.
-- **length**: Number of bytes to transmit.
-- **Return**: Returns whether the SPI is busy in transmission.
+  - **pSPIHandle**: SPI handle of the SPI peripheral from which data is being sent.
+  - **pTxBuffer**: Pointer to the transmitter buffer where the data being sent is stored.
+  - **length**: Number of bytes to transmit.
+  - **Return**: Returns whether the SPI is busy in transmission.
 - **Note**: This is a non-blocking call.
 
 #### SPI Data Receive
@@ -131,9 +131,9 @@ This structure holds the configuration settings for the SPI peripheral.
 - **Description**: Receives data from the specified SPI peripheral.
 - **Parameters**:
 - **pSPIx**: Handle to the SPI peripheral from which data is being sent.
-- **pRxBuffer**: Pointer to the receiver buffer where the received data will be stored.
-- **length**: Length of the data to be received in bytes.
-- **Return**: None
+  - **pRxBuffer**: Pointer to the receiver buffer where the received data will be stored.
+  - **length**: Length of the data to be received in bytes.
+  - **Return**: None
 - **Note**: This is a blocking call (polling).
 
 #### SPI Data Receive in Interrupt Mode
@@ -142,10 +142,10 @@ This structure holds the configuration settings for the SPI peripheral.
 
 - **Description**: Receives data via the specified SPI peripheral in interrupt mode.
 - **Parameters**:
-- **pSPIHandle**: SPI handle of the SPI peripheral from which data is being received.
-- **pRxBuffer**: Pointer to the receiver buffer where the received data will be stored.
-- **length**: Number of bytes to receive.
-- **Return**: Returns whether the SPI is busy in reception.
+  - **pSPIHandle**: SPI handle of the SPI peripheral from which data is being received.
+  - **pRxBuffer**: Pointer to the receiver buffer where the received data will be stored.
+  - **length**: Number of bytes to receive.
+  - **Return**: Returns whether the SPI is busy in reception.
 - **Note**: This is a non-blocking call
 
 #### SPI Interrupt Configuration
@@ -154,9 +154,9 @@ This structure holds the configuration settings for the SPI peripheral.
 
 - **Description**: Sets the SPI interrupt configuration in NVIC registers.
 - **Parameters**:
-- **IRQNumber**: Interrupt number.
-- **EnorDi**: Interrupt enable or disable (ENABLE or DISABLE).
-- **Return**: None
+  - **IRQNumber**: Interrupt number.
+  - **EnorDi**: Interrupt enable or disable (ENABLE or DISABLE).
+  - **Return**: None
 - **Note**: None
 
 #### SPI Interrupt Priority Configuration
@@ -165,9 +165,9 @@ This structure holds the configuration settings for the SPI peripheral.
 
 - **Description**: Sets the SPI interrupt priority configuration in NVIC IPRx registers.
 - **Parameters**:
-- **IRQNumber**: Interrupt number.
-- **IRQPriority**: Interrupt priority.
-- **Return**: None
+  - **IRQNumber**: Interrupt number.
+  - **IRQPriority**: Interrupt priority.
+  - **Return**: None
 - **Note**: None
 
 #### Other Peripheral Control APIs
