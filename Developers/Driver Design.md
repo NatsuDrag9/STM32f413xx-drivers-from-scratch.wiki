@@ -39,7 +39,7 @@ The drivers for the following ports (for GPIO) / peripherals (for serial protoco
 - SPIx (x = 1, 2, 3, 4)
 - I2Cx (x = 1, 2, 3)
 - USARTx (x = 1, 2, 3, 6)
-- UARTx (x = 4, 5, 7, 8, 9, 10)
+- USARTx (x = 4, 5, 7, 8, 9, 10)
 
 <img src="./assets/gpio_driver_layer.webp" alt="gpio-driver-layer"></img>
 
