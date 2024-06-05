@@ -1,6 +1,6 @@
 ## Overview
 
-In a complex system, this library would essentially act as the driver layer. Keeping this structure in mind, it has a modular design and provides the client (usually, the application of any embedded system) with easily accessible APIs.
+In a complex system, this library would essentially act as the driver layer. Keeping this structure in mind, it has a modular design and provides the client (typically, the application layer of an embedded system) with easily accessible APIs.
 
 ### Driver Layer
 
