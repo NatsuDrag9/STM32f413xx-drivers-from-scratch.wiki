@@ -31,6 +31,8 @@ The implementation is structured as follows:
 
 For an in-depth description on design and apis, read the [Developers](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/wiki/Developers) page.
 
+The drivers were tested with an Arduino. Click on this [link](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/tree/main/code/Src) for the tests and example usage.
+
 ## Credits and References
 
 - [Mastering Microcontroller and Embedded Driver Development](https://www.udemy.com/course/mastering-microcontroller-with-peripheral-driver-development/?kw=mastering+microcontroller&src=sac) course by Kiran Nayak.
