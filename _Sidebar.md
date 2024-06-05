@@ -6,6 +6,5 @@
    - [SPI APIs](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/wiki/SPI_Api_Documentation)
    - [I2C APIs](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/wiki/I2C_Api_Documentation)
    - [USART APIs](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/wiki/USART_Api_Documentation)
-   - [Driver Tests](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/wiki/Driver_Tests)
 
 3. [Recruiters](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/wiki/Recruiters)

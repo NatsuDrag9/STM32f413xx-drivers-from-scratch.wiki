@@ -1,6 +1,6 @@
 # Overview
 
-This page serves as a guide to understand the structure and design of the library as well as provides documentation for the APIs with simple test files. For easy navigation, the guide is structured as follows:
+This page serves as a guide to understand the structure and design of the library as well as provides documentation for the APIs. For easy navigation, the guide is structured as follows:
 
 - [Developers](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/wiki/Developers)
 - [Potential Employers / Recruiters](https://github.com/NatsuDrag9/STM32f413xx-drivers-from-scratch/wiki/Recruiters)
